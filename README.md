@@ -2,13 +2,15 @@
 
 <img src="./assets/banner.svg" width="100%" alt="MrSmarty0 Banner" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=38&lines=Reverse+Engineering+Games+%26+Emulator+Internals;Building+Memory+Tooling+in+C%2B%2B+(20-40%25);Learning+Rust+from+Scratch+by+Porting+Real+Tools;Always+Curious+%E2%80%A2+Always+Building+Something+New" alt="Typing SVG" />
+<br />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=36&lines=Game+Reverse+Engineering+%26+Emulator+Internals;Building+Native+Memory+Tooling+in+C%2B%2B+(20-40%25);Learning+Rust+by+Porting+Real+Win32+Projects;Always+Curious+%E2%80%A2+Always+Building+Something+New" alt="Typing SVG" />
 
 <p>
-  <a href="#about-me"><img src="https://img.shields.io/badge/About-0d1117?style=flat-square&logo=github&logoColor=38bdf8" /></a>
-  <a href="#selected-projects"><img src="https://img.shields.io/badge/Projects-0d1117?style=flat-square&logo=rust&logoColor=dea584" /></a>
-  <a href="#skills--tooling"><img src="https://img.shields.io/badge/Skills%20%26%20Stack-0d1117?style=flat-square&logo=cplusplus&logoColor=38bdf8" /></a>
-  <a href="#github-analytics"><img src="https://img.shields.io/badge/Analytics-0d1117?style=flat-square&logo=googleanalytics&logoColor=38bdf8" /></a>
+  <a href="#about"><img src="https://img.shields.io/badge/About-0d1117?style=flat-square&logo=github&logoColor=38bdf8" /></a>
+  <a href="#featured-work"><img src="https://img.shields.io/badge/Featured%20Work-0d1117?style=flat-square&logo=rust&logoColor=dea584" /></a>
+  <a href="#stack--tools"><img src="https://img.shields.io/badge/Stack%20%26%20Tools-0d1117?style=flat-square&logo=cplusplus&logoColor=38bdf8" /></a>
+  <a href="#analytics"><img src="https://img.shields.io/badge/Analytics-0d1117?style=flat-square&logo=googleanalytics&logoColor=38bdf8" /></a>
   <img src="https://komarev.com/ghpvc/?username=MrSmarty0&label=Views&color=0f172a&style=flat-square&abbreviated=true" />
 </p>
 
@@ -16,18 +18,18 @@
 
 ---
 
-### About Me
+### About
 
-I'm a self-driven **game reverse engineering enthusiast** who loves taking apart binaries, understanding how Android emulators and game engines manage memory, and turning what I learn into working native utilities.
+I'm a **game reverse engineering enthusiast** focused on how games and Android emulators work at the memory and binary level — turning what I learn into clean, practical Windows utilities.
 
-- **Main Comfort Zone:** `C++` (`~20–40%`) — Win32 memory tooling, input/aim utilities, and `ImGui` overlays
-- **Currently Learning:** `Rust` — brand new to Rust, learning fast by porting real `C++` memory bridges & `egui`/`Direct2D` overlays
-- **Other Basics:** `C#` & `JavaScript` — basic familiarity for lightweight companion tools and web utilities
-- **Core Passion:** Reverse engineering games, inspecting `IL2CPP` / `PE` / `ELF` structures, and learning something new every day
+- **C++ (`~20–40%`):** My primary comfort zone for Win32 memory tools, driver/DLL patchers, and `ImGui` overlays.
+- **Rust (`Learning`):** Brand new to Rust and actively learning by porting real `C++` emulator bridges & `egui` / `Direct2D` tools.
+- **C# & JavaScript (`Basics`):** Basic familiarity for lightweight companion utilities and web tools.
+- **Mindset:** Curious, hands-on, and always learning something new through real builds.
 
 ---
 
-### Selected Projects
+### Featured Work
 
 <table>
 <tr>
@@ -35,40 +37,45 @@ I'm a self-driven **game reverse engineering enthusiast** who loves taking apart
 
 #### 🦀 [External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust)
 [![Release](https://img.shields.io/github/v/release/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust?style=flat-square&color=38bdf8)](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust/releases/latest)
-![Rust](https://img.shields.io/badge/Rust-Learning-dea584?style=flat-square&logo=rust&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-Learning-dea584?style=flat-square&logo=rust&logoColor=black)
 
-- **Goal:** Read/write Android guest memory inside **BlueStacks 5 (`HD-Player.exe`)** purely from Rust without C++ runtime dependencies.
-- **How it works:** Resolves guest `task_struct`/`mm_struct` → `CR3` and performs cached `GVA → GPA → HVA` page-table translation via Win32 APIs.
-- **Output:** Reusable Rust crate + `basic_rpm_wpm.exe` release package.
+Pure Rust external `RPM/WPM` bridge for **BlueStacks 5 (`HD-Player.exe`)** resolving guest `CR3` and translating `GVA → GPA → HVA` with zero C++ runtime dependencies.
+
+[Releases](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust/releases/latest) · [Source](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust)
 
 </td>
 <td width="50%" valign="top">
 
-#### 🎯 [WinRar-AimOptimizer](https://github.com/MrSmarty0/WinRar-AimOptimizer)
+#### 🔧 [BlueStack-MSI5-Driver-Patch](https://github.com/MrSmarty0/BlueStack-MSI5-Driver-Patch)
+[![Release](https://img.shields.io/github/v/release/MrSmarty0/BlueStack-MSI5-Driver-Patch?style=flat-square&color=38bdf8)](https://github.com/MrSmarty0/BlueStack-MSI5-Driver-Patch/releases/latest)
 ![C++](https://img.shields.io/badge/C%2B%2B-Win32-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Emulator](https://img.shields.io/badge/Target-MuMu%20%2F%20HD--Player-0f172a?style=flat-square)
 
-- **Goal:** Minimize unwanted vertical mouse drift during ADS in Android emulators (`MuMu` & `HD-Player`).
-- **How it works:** Lightweight native `C++` Win32 utility tuned for low overhead and clean execution.
-- **Output:** Standalone Windows desktop utility.
+Standalone `C++` Win32 patcher replacing `BstkDrv_msi5.sys` & `BstkVMM.dll` on latest **MSI App Player 5** (e.g. `5.22.75.6322`) to unlock full external memory region access.
+
+[Releases](https://github.com/MrSmarty0/BlueStack-MSI5-Driver-Patch/releases/latest) · [Packages](https://github.com/users/MrSmarty0/packages?repo_name=BlueStack-MSI5-Driver-Patch)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### ⚙️ [BypassAPI](https://github.com/MrSmarty0/BypassAPI)
-![Backend](https://img.shields.io/badge/Scope-API%20%26%20Backend-0f172a?style=flat-square)
+#### 🎯 [WinRar-AimOptimizer](https://github.com/MrSmarty0/WinRar-AimOptimizer)
+![C++](https://img.shields.io/badge/C%2B%2B-Win32-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Target](https://img.shields.io/badge/MuMu%20%2F%20HD--Player-0f172a?style=flat-square)
 
-- **Goal:** Experimental service endpoints and backend helper utilities for tooling integration.
+Lightweight `C++` utility that reduces vertical mouse drift during ADS in Android emulators (`MuMu` and `HD-Player`).
+
+[View Repository](https://github.com/MrSmarty0/WinRar-AimOptimizer)
 
 </td>
 <td width="50%" valign="top">
 
-#### 🧩 [UIDManager](https://github.com/MrSmarty0/UIDManager)
-![Tooling](https://img.shields.io/badge/Scope-UID%20Management-0f172a?style=flat-square)
+#### ⚙️ [BypassAPI](https://github.com/MrSmarty0/BypassAPI) & 🧩 [UIDManager](https://github.com/MrSmarty0/UIDManager)
+![Tooling](https://img.shields.io/badge/Scope-API%20%26%20Utilities-0f172a?style=flat-square)
 
-- **Goal:** Lightweight UID lookup, organization, and management utility.
+Companion backend API endpoints and lightweight UID management/lookup utilities.
+
+[BypassAPI](https://github.com/MrSmarty0/BypassAPI) · [UIDManager](https://github.com/MrSmarty0/UIDManager)
 
 </td>
 </tr>
@@ -76,13 +83,13 @@ I'm a self-driven **game reverse engineering enthusiast** who loves taking apart
 
 ---
 
-### Skills & Tooling
+### Stack & Tools
 
 <table>
 <tr>
 <th align="left" width="33%">Languages</th>
 <th align="left" width="34%">Reversing & Internals</th>
-<th align="left" width="33%">Graphics & Environment</th>
+<th align="left" width="33%">Graphics & Build</th>
 </tr>
 <tr>
 <td valign="top">
@@ -96,8 +103,8 @@ I'm a self-driven **game reverse engineering enthusiast** who loves taking apart
 <td valign="top">
 
 - `IDA Pro` · `x64dbg` · `Cheat Engine`
-- `Frida` (`Il2Cpp` runtime hooks)
-- `PE` / `ELF` / `IL2CPP` structures
+- `Frida` (`IL2CPP` runtime hooks)
+- `PE` / `ELF` / `IL2CPP` analysis
 - `GVA → GPA → HVA` emulator memory
 
 </td>
@@ -106,7 +113,7 @@ I'm a self-driven **game reverse engineering enthusiast** who loves taking apart
 - `Win32 API` · `Direct3D 11` · `Direct2D`
 - `Dear ImGui` · `egui`
 - `Visual Studio` · `VS Code` · `Cargo`
-- `Git` · `GitHub`
+- `Git` · `GitHub Actions` · `NuGet`
 
 </td>
 </tr>
@@ -114,15 +121,7 @@ I'm a self-driven **game reverse engineering enthusiast** who loves taking apart
 
 ---
 
-### Learning Roadmap
-
-- [x] Build & release a standalone `Rust` external `RPM/WPM` bridge for BlueStacks 5
-- [ ] Deepen `Rust` ownership, concurrency, and safe FFI patterns for Win32 tooling
-- [ ] Practice `ARM64` / `IL2CPP` static slicing and `Direct2D` hardware-paced rendering
-
----
-
-### GitHub Analytics
+### Analytics
 
 <div align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=MrSmarty0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" />
