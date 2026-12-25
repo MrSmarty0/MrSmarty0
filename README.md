@@ -1,194 +1,63 @@
-<!-- ===================================================== -->
-<!--                    ⚡ MASTER README ⚡                 -->
-<!-- ===================================================== -->
+<div align="center">
 
-<p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,50:0f172a,100:111827&text=MrSmarty0&fontColor=38BDF8&fontSize=60&animation=fadeIn&fontAlignY=38&desc=Building%20Modern%20Projects%20•%20Learning%20Everyday%20•%20Creating%20Without%20Limits&descAlignY=60&descSize=18"
-  />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:020617,50:0f172a,100:1e293b&text=MrSmarty0&fontColor=38BDF8&fontSize=54&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%E2%80%A2%20Rust%20%26%20C%2B%2B20%20%E2%80%A2%20Windows%20Internals%20%26%20Graphics&descAlignY=62&descSize=16" width="100%" />
 
-<!-- ===================================================== -->
-<!--                  🌌 ANIMATED BANNER                  -->
-<!-- ===================================================== -->
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=38BDF8&center=true&vCenter=true&width=780&height=45&lines=Rust+%26+C%2B%2B20+Systems+Developer;Windows+Internals+%7C+Emulator+Memory+Bridges;DirectX+11+%E2%80%A2+Direct2D+%E2%80%A2+egui+%E2%80%A2+ImGui;Performance-First+Native+Tooling" alt="Typing SVG" />
 
-<p align="center">
-  <img 
-    src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" 
-    width="420"
-    alt="Coding Animation"
-  />
-  <img 
-    src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" 
-    width="420"
-    alt="Code Animation"
-  />
-</p>
-
-<!-- ===================================================== -->
-<!--                 ✨ TYPING ANIMATION ✨                -->
-<!-- ===================================================== -->
-
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=1000&height=80&lines=Passionate+Developer;Building+Modern+Desktop+Projects;Focused+on+Performance+%26+Clean+UI;Learning+Something+New+Everyday;Turning+Ideas+Into+Reality;Code+•+Build+•+Improve+•+Repeat"
-  />
-</p>
-
-<!-- ===================================================== -->
-<!--                   🔥 PREMIUM BADGES 🔥                -->
-<!-- ===================================================== -->
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-111827?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Editor-VS%20Code%20%26%20Visual%20Studio-0ea5e9?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/System-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-059669?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Code-C%2B%2B%20%7C%20C%23%20%7C%20JS-9333ea?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🚀-20%2B%20Projects-FF6B6B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/⭐-100%25%20Commitment-4ECDC4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/💡-Innovation%20Driven-F7FFF7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/🎯-Goal%20Oriented-FFE66D?style=for-the-badge"/>
-</p>
-
-<!-- ===================================================== -->
-<!--                    👀 PROFILE VIEWS                   -->
-<!-- ===================================================== -->
-
-<p align="center">
-  <img 
-    src="https://komarev.com/ghpvc/?username=MrSmarty0&label=✨%20Profile%20Views&color=38BDF8&style=for-the-badge&abbreviated=true"
-  />
-</p>
-
----
-
-<!-- ===================================================== -->
-<!--                   🎪 ANIMATED TECH STACK              -->
-<!-- ===================================================== -->
-
-## Tech Stack & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,js,html,css,react,nodejs,python,git,github,vscode,visualstudio,stackoverflow,md" />
-</p>
-
-
----
-
-<!-- ===================================================== -->
-<!--              📊 ANIMATED STATS SECTION                -->
-<!-- ===================================================== -->
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/MrSmarty0?label=Followers&style=for-the-badge&color=38BDF8" />
-  <img src="https://img.shields.io/github/stars/MrSmarty0?label=Total%20Stars&style=for-the-badge&color=38BDF8" />
-  <img src="https://img.shields.io/github/last-commit/MrSmarty0/MrSmarty0?label=Last%20Update&style=for-the-badge&color=38BDF8" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?label=Repositories&query=public_repos&url=https://api.github.com/users/MrSmarty0&style=for-the-badge&color=38BDF8" />
-  <img src="https://img.shields.io/badge/dynamic/json?label=GitHub%20Age&query=created_at&url=https://api.github.com/users/MrSmarty0&style=for-the-badge&color=38BDF8" />
-</p>
-
-<!-- Most Used Languages -->
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=dea584" />
+  <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/DirectX%2011%20%2F%20D2D-0F172A?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=MrSmarty0&label=Views&color=38BDF8&style=for-the-badge&abbreviated=true" />
 </p>
 
-
-<!-- ===================================================== -->
-<!--              🏆 WORKING ACHIEVEMENTS                  -->
-<!-- ===================================================== -->
-
-## GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrSmarty0&theme=radical" width="95%" />
-</p>
-
-<!-- ===================================================== -->
-<!--              💬 WORKING QUOTE SECTION                 -->
-<!-- ===================================================== -->
-
-## Dev Quote of the Day
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+</div>
 
 ---
 
-<!-- ===================================================== -->
-<!--              🃏 WORKING JOKE SECTION                  -->
-<!-- ===================================================== -->
+### Focus & Engineering
 
-## Developer Humor
-
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder&bgColor=0d1117&qColor=38BDF8&aColor=38BDF8" alt="Jokes Card" />
-</p>
-
-
-<!-- ===================================================== -->
-<!--              🔥 RECENT ACTIVITY (WORKING)             -->
-<!-- ===================================================== -->
-
-## Recent GitHub Activity
-
-<!-- This shows your actual recent activity -->
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrSmarty0&theme=radical" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MrSmarty0&theme=radical" width="31%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MrSmarty0&theme=radical" width="31%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrSmarty0&theme=radical" width="31%" />
-</p>
+- **Systems & Memory Tooling (Rust / C++20):** Process & module enumeration, `GVA → GPA → HVA` guest page-table translation for Android emulators, pattern scanning, and safe RAII Win32 wrappers.
+- **Graphics & Overlays:** Hardware-paced `D3D11` / `DXGI` / `Direct2D` / `DirectWrite` transparent overlays and event-driven `egui` & `ImGui` interfaces.
+- **Reverse Engineering & Analysis:** Static/dynamic binary analysis (`IDA Pro`, `x64dbg`, `Frida`), IL2CPP metadata & schema inspection.
+- **Web & Automation:** Backend APIs and dashboards with `Node.js`, `JavaScript`, `Python`, and `C#`.
 
 ---
 
-<!-- ===================================================== -->
-<!--              📱 SOCIAL CONNECTIONS                   -->
-<!-- ===================================================== -->
+### Featured Repositories
 
-## Let's Connect
-
-<p align="center">
-  <a href="https://discord.gg/Armora">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-</p>
+| Repository | Stack | Summary |
+|---|---|---|
+| [**External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust**](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust) | `Rust` `Win32` | Pure Rust external `RPM/WPM` bridge for BlueStacks 5 (`HD-Player.exe`) with `GVA → GPA → HVA` translation & module resolution |
+| [**WinRar-AimOptimizer**](https://github.com/MrSmarty0/WinRar-AimOptimizer) | `C++` `Win32` | Lightweight C++ utility reducing vertical mouse drift during ADS in Android emulators (`MuMu` / `HD-Player`) |
+| [**BypassAPI**](https://github.com/MrSmarty0/BypassAPI) | `Backend` `API` | Service API & backend integration utilities |
+| [**UIDManager**](https://github.com/MrSmarty0/UIDManager) | `Tooling` | UID management & lookup tooling |
 
 ---
 
-<!-- ===================================================== -->
-<!--              ⏱️ CURRENT TIME & DATE                  -->
-<!-- ===================================================== -->
+### Tech Stack
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&height=30&lines=✨+Always+Coding+%7C+Always+Growing+✨" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,cs,js,react,nodejs,python,git,github,visualstudio,vscode,md&theme=dark" />
+</div>
 
 ---
 
-<!-- ===================================================== -->
-<!--              🎨 ANIMATED DIVIDER                     -->
-<!-- ===================================================== -->
+### GitHub Metrics
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:38BDF8,100:020617&section=footer&text=Thanks%20for%20visiting!&fontColor=38BDF8&animation=twinkling&fontSize=30&fontAlignY=70" />
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrSmarty0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrSmarty0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+</div>
 
-<!-- ===================================================== -->
-<!--                  END OF README                        -->
-<!-- ===================================================== -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=MrSmarty0&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0:020617,50:0f172a,100:1e293b" width="100%" />
+</div>
