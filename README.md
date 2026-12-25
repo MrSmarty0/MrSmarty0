@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090d16,50:0f172a,100:1e293b&text=MrSmarty0&fontColor=e2e8f0&fontSize=52&fontAlignY=38&desc=Game%20Reverse%20Engineering%20%20%E2%80%A2%20%20C%2B%2B%20%26%20Learning%20Rust%20%20%E2%80%A2%20%20Internals%20Explorer&descAlignY=62&descSize=15" width="100%" />
+<img src="./assets/banner.svg" width="100%" alt="MrSmarty0 Banner" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=38BDF8&center=true&vCenter=true&width=720&height=38&lines=Reverse+Engineering+Games+%26+Emulator+Internals;Building+Memory+Tooling+in+C%2B%2B+(20-40%25);Learning+Rust+from+Scratch+by+Porting+Real+Tools;Always+Curious+%E2%80%A2+Always+Building+Something+New" alt="Typing SVG" />
 
