@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=160&color=0:090d16,50:0f172a,100:090d16&text=MrSmarty0&fontColor=e2e8f0&fontSize=46&fontAlignY=42&desc=Systems%20Engineer%20%20%E2%80%A2%20%20Rust%20%26%20C%2B%2B20%20%20%E2%80%A2%20%20Windows%20Internals%20%26%20Graphics&descAlignY=68&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=155&color=0:090d16,50:0f172a,100:090d16&text=MrSmarty0&fontColor=e2e8f0&fontSize=46&fontAlignY=42&desc=Game%20Reverse%20Engineering%20%20%E2%80%A2%20%20C%2B%2B%20%26%20Learning%20Rust%20%20%E2%80%A2%20%20Always%20Exploring&descAlignY=68&descSize=15" width="100%" />
 
 <p>
-  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-1.75%2B-0d1117?style=flat-square&logo=rust&logoColor=dea584" /></a>
-  <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-20-0d1117?style=flat-square&logo=cplusplus&logoColor=38bdf8" /></a>
-  <a href="https://learn.microsoft.com/en-us/windows/win32/"><img src="https://img.shields.io/badge/Win32-x64-0d1117?style=flat-square&logo=windows&logoColor=38bdf8" /></a>
-  <a href="https://learn.microsoft.com/en-us/windows/win32/direct3d11/atoc-dx-graphics-direct3d-11"><img src="https://img.shields.io/badge/Graphics-D3D11%20%7C%20Direct2D-0d1117?style=flat-square" /></a>
+  <img src="https://img.shields.io/badge/Passion-Game%20Reversing-0d1117?style=flat-square&logo=cplusplus&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Learning-Rust-0d1117?style=flat-square&logo=rust&logoColor=dea584" />
+  <img src="https://img.shields.io/badge/Platform-Windows%20%26%20Android%20Emulators-0d1117?style=flat-square&logo=windows&logoColor=38bdf8" />
   <img src="https://komarev.com/ghpvc/?username=MrSmarty0&label=Profile%20Views&color=0f172a&style=flat-square&abbreviated=true" />
 </p>
 
@@ -14,26 +13,35 @@
 
 ---
 
-### Engineering Overview
+### About Me
 
-Building low-overhead native tooling in **Rust** and **C++20** for Windows internals, emulator guest-memory translation, and hardware-accelerated overlays.
+I enjoy **game reverse engineering**, digging into how game engines and Android emulators work under the hood, and constantly **learning new things** by building real projects.
+
+- **C++** — My main language (`~20–40%` comfort level) for Win32 memory tools, overlays, and emulator utilities.
+- **Rust** — Brand new to it and actively learning by porting C++ memory bridges and tools to Rust.
+- **C# & JavaScript** — Basic familiarity for small desktop/web utilities.
+- **What Drives Me** — Reversing games, analyzing binaries (`IL2CPP` / `PE` / `ELF`), and picking up new internals concepts every day.
+
+---
+
+### What I Work On & Learn
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### Systems & Memory
-- Usermode `Win32` / `NT` process & module enumeration
-- `GVA → GPA → HVA` guest page-table translation for Android emulators (`HD-Player.exe`)
-- High-speed multi-threaded AoB scanning & RAII handle/patch lifecycle management
+#### Game Reversing & Internals
+- Exploring `IDA Pro`, `x64dbg`, `Cheat Engine`, and `Frida`
+- Studying `IL2CPP` structures, offsets, and runtime memory layouts
+- Android emulator guest-memory analysis (`HD-Player.exe` / `BlueStacks 5`)
 
 </td>
 <td width="50%" valign="top">
 
-#### Graphics & Tooling
-- Transparent hardware-vsynced `D3D11` / `DXGI` / `Direct2D` / `DirectWrite` overlays
-- Event-driven desktop UIs in `egui` and `Dear ImGui` with zero-idle overhead
-- Static/dynamic binary analysis (`IDA Pro`, `x64dbg`, `Frida`) & IL2CPP inspection
+#### Native Tooling & Learning
+- Building external memory readers/writers (`RPM/WPM`) in `C++` and `Rust`
+- Experimenting with `DirectX 11`, `Direct2D`, `ImGui`, and `egui`
+- Turning small reversing experiments into clean, working utilities
 
 </td>
 </tr>
@@ -48,11 +56,11 @@ Building low-overhead native tooling in **Rust** and **C++20** for Windows inter
 <td width="50%" valign="top">
 
 #### [External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust)
-`Rust` · `Win32` · `MIT`
+`Rust (Learning)` · `Win32` · `MIT`
 
-Pure Rust external `RPM/WPM` bridge for **BlueStacks 5** resolving guest `task_struct`/`mm_struct` → `CR3` and translating `GVA → GPA → HVA` with zero C++ dependencies.
+My first public **Rust** port of an external `RPM/WPM` bridge for **BlueStacks 5**, translating guest `CR3` / `GVA → GPA → HVA` addresses from usermode.
 
-[Latest Release (`v0.1.0`)](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust/releases/latest) · [API Reference](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust#api-reference)
+[Latest Release (`v0.1.0`)](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust/releases/latest) · [README](https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust#readme)
 
 </td>
 <td width="50%" valign="top">
@@ -60,7 +68,7 @@ Pure Rust external `RPM/WPM` bridge for **BlueStacks 5** resolving guest `task_s
 #### [WinRar-AimOptimizer](https://github.com/MrSmarty0/WinRar-AimOptimizer)
 `C++` · `Win32` · `Emulator`
 
-Lightweight C++ utility designed to minimize vertical mouse drift during ADS in Android emulators (`MuMu` and `HD-Player`).
+A lightweight `C++` utility that reduces vertical mouse drift during ADS in Android emulators (`MuMu` and `HD-Player`).
 
 [View Repository](https://github.com/MrSmarty0/WinRar-AimOptimizer)
 
@@ -70,9 +78,9 @@ Lightweight C++ utility designed to minimize vertical mouse drift during ADS in 
 <td width="50%" valign="top">
 
 #### [BypassAPI](https://github.com/MrSmarty0/BypassAPI)
-`API` · `Backend`
+`API` · `Utility`
 
-Backend service API and endpoint integration utilities.
+Lightweight backend API experiments and utility endpoints.
 
 [View Repository](https://github.com/MrSmarty0/BypassAPI)
 
@@ -80,9 +88,9 @@ Backend service API and endpoint integration utilities.
 <td width="50%" valign="top">
 
 #### [UIDManager](https://github.com/MrSmarty0/UIDManager)
-`Tooling` · `Automation`
+`C# / Tooling`
 
-UID management, validation, and lookup tooling.
+Simple UID management and lookup utility.
 
 [View Repository](https://github.com/MrSmarty0/UIDManager)
 
@@ -92,18 +100,18 @@ UID management, validation, and lookup tooling.
 
 ---
 
-### Core Stack
+### Current Skill Map
 
 ```text
-Languages   : Rust, C++20, C#, Python, JavaScript / TypeScript
-Windows/GFX : Win32 API, Direct3D 11, DXGI, Direct2D, DirectWrite, egui, Dear ImGui
-Analysis    : IDA Pro, x64dbg, Frida, IL2CPP / ELF / PE Internals
-Tooling     : Cargo, CMake, MSVC, Git, GitHub Actions, Node.js
+Main / Learning : C++ (~20–40%)  |  Rust (Beginner — Learning via Projects)
+Basics          : C# (Basics)    |  JavaScript (Basics)
+Reversing Focus : IDA Pro, x64dbg, Cheat Engine, Frida, IL2CPP, BlueStacks Memory
+Mindset         : Curious, hands-on, always learning something new
 ```
 
 ---
 
-### Activity & Metrics
+### GitHub Activity
 
 <div align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=MrSmarty0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" />
@@ -112,8 +120,4 @@ Tooling     : Cargo, CMake, MSVC, Git, GitHub Actions, Node.js
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=MrSmarty0&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrSmarty0&bg_color=0d1117&color=94a3b8&line=38bdf8&point=e2e8f0&area=true&hide_border=true" width="100%" />
 </div>
